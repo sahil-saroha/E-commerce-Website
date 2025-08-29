@@ -4,9 +4,8 @@ const cors = require('cors');
 const app = express();
 const PORT = 3001;
 
-// Enable CORS for all routes
-// This allows your React frontend (running on a different port)
-// to make requests to this backend server.
+//  CORS for all routes
+
 app.use(cors());
 
 // A mock database of products
